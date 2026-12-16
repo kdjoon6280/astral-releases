@@ -1,8 +1,8 @@
 {
   "package": "com.djql.astral",
-  "code": 3,
-  "version": "1.2.0",
-  "sha256": "eeea11aeafce06e7311912633cf1f1de8a8db016321601788b5e0d909e453c98",
-  "size": 3760367,
-  "signature": "TflItzOUKmlimAOyO5TezIPRHUo89mVXvQ+IsR/uifs9WXtbw8nLN8wPFyqaescvbG4Ltc3jJ1g5pYgGraJgC2rq5c3xG8/Pz6pvmqMbxbMSdMEUWKaMDnlRNHz//Sl+/cxUNktYqTIes995DCIagFO6Ac+eyphb6D3AtLLJzsmWxfSR7Y5WJo/pUTMwLeXIvuKiswXBzuG6J+2sHDFvZAX+pt3nKsdx7Rhi+N+LpHIGXmQ5LIGfk+++woHP732EB02ZhzGaPj740HkZ7jaO2BDXBZjg/RIWoDwgT0zrQNogWp11ledAAEuLZAv0Sb9u5bIdGJ+N1T27MeWY8c6Deg=="
+  "code": 4,
+  "version": "1.3.0",
+  "sha256": "ef91450bab8076c6958eee4058c4ecdaf39ecfbda95f6109119ea9735fcf4cc8",
+  "size": 7127431,
+  "signature": "PfP+F7ayZ5lJTzakceZQrGDTq/f7Fq2EJ7e+AY58q6wJgH8g7j8ReZ8nmeXke8nDWABz7Yg738Mm32NuR2tH2TcfCnV67X7TGnnzWFYHVmwk++LMUpxT3Ki63ea9yWexJ3zUhKdXg1XckSo2HxTkf5eZLdaKfHW+duThlgmcpdOkcqz3zhQbFqgJ9atB1QiMWbg9ybwXq7NNyuJg7BqYU/c7az2BVIOzHf11rZkHfQOt4TuoGcJ1mn0oexVKKtid3gS0tcHJgMCZoSnvCW22ycUNnl2VtnwqGzu7J1qghM9Os05F9rMFuk8xyaf8YmPLYspIKwYZGCRkzP8CnQJJ0A=="
 }
