@@ -1,0 +1,38 @@
+name: Prepare APK download
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/assemble-download.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify published APK
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          base = Path('merge-v2')
+          info = json.loads((base / 'latest.json').read_text())
+          assert info['code'] == 25 and info['version'] == '2.8.0'
+          parts = [base / 'r25' / ('MergeHeroes.apk.' + str(i)) for i in range((info['size'] + info['part'] - 1) // info['part'])]
+          data = b''.join(p.read_bytes() for p in parts)
+          assert len(data) == info['size']
+          assert hashlib.sha256(data).hexdigest() == info['sha256']
+          out = Path('downloads/MergeHeroes-2.8.0.apk')
+          out.parent.mkdir(parents=True, exist_ok=True)
+          out.write_bytes(data)
+          PY
+      - name: Publish verified download
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add downloads/MergeHeroes-2.8.0.apk
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish verified Merge Heroes 2.8.0 APK download'
+            git push
+          fi
